@@ -22,6 +22,13 @@
 
 ### 1.3 코드 구조
 - **export 및 함수 선언**
+  - 컴포넌트 선언 예시:
+    ```tsx
+     const Component = () => {
+       }
+      
+     export default Component;
+    ```
   - 함수 선언 예시:
     ```tsx
     export const handleInput = () => { 
